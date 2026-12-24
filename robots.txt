@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ceyhununlu.github.io/rentalproof/sitemap.xml
